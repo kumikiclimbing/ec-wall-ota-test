@@ -1,0 +1,5 @@
+*
+!/.gitignore
+!/index.html
+!/manifest.txt
+!/firmware.bin
